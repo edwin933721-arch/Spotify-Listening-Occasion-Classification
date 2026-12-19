@@ -1,0 +1,13 @@
+# Raw datasets
+*.csv
+*.xlsx
+*.parquet
+*.zip
+
+# Jupyter / Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS system file
+.DS_Store
